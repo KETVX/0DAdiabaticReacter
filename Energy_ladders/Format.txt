@@ -1,0 +1,8 @@
+Atomic species:
+energy ladder(cm-1) | degeneracy | orbital angular momentum | electron angular momentum
+
+Molecular species:
+N2
+1 energy ladder(cm-1) |2 degeneracy |3 projection of the orbital angular momentum |4 total electronic spin angular momentum |5 dissociation energy (cm-1) |6 equilibrium distance (A) "6|7" maximum vibrational quantum number "7|8" Y00 Y10 Y12 Y30 Y40 Y50 Y60 "14|15" Y01 Y11 Y21 Y31 Y41 "19|"
+N2p:
+1 energy ladder(cm-1) |2 degeneracy |3 projection of the orbital angular momentum |4 total electronic spin angular momentum |5 dissociation energy (cm-1) |6 equilibrium distance (A) "6|7" maximum vibrational quantum number "7|8" Y00 Y10 Y12 Y30 Y40 Y50 Y60 Y70 "15|16" Y01 Y11 Y21 Y31 "19|"
